@@ -2,7 +2,7 @@
 
 Projeto completo de Análise Exploratória de Dados (EDA) e Teste de Hipótese em Python sobre pedidos de uma loja de roupas online atuando na **Grande São Luís (MA)** entre **agosto e outubro de 2026**.
 
-**Integrantes:** `[INSERIR NOMES DOS INTEGRANTES]`
+**Integrantes:** `[Marcos Davi Taveira de Sousaa]`
 
 ---
 
